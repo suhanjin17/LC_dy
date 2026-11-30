@@ -8,6 +8,7 @@ add_executable(LC
     src/App.cpp
     src/Systems/GameClock.cpp
     src/Gameplay/Player.cpp
+    src/Render/Sprites.cpp
     src/World/TileMap.cpp
 )
 target_compile_features(LC PRIVATE cxx_std_17)
